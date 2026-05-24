@@ -1,0 +1,16 @@
+Package: com.richix.rebootbutton
+Version: 0.0.1-1+debug
+Architecture: iphoneos-arm64
+Maintainer: Richix
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.richix.rebootbutton_0.0.1-1+debug_iphoneos-arm64.deb
+Size: 5686
+MD5sum: 90e2dba412338d82e3842c5be6821952
+SHA1: 793d8c3db2a3653a569b1c6142242719b4f2ed75
+SHA256: f394072263cff9a11224c5012dfe7a17851d82a2713aa8cc2511c9dfd74f9b6c
+Section: Tweaks
+Description: An awesome MobileSubstrate tweak!
+Author: Richix
+Name: RebootButton
+
